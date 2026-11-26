@@ -1,0 +1,8 @@
+{"op":"ADD","id":"A","urgency":5,"work":8}
+{"op":"ADD","id":"B","urgency":7,"work":3}
+{"op":"CHANGE","id":"A","urgency":7,"work":3}
+{"op":"TAKE"}
+{"op":"CHANGE","id":"A","urgency":10,"work":1}
+{"op":"TAKE"}
+{"op":"TAKE"}
+{"op":"ADD","id":42,"urgency":1,"work":2}
